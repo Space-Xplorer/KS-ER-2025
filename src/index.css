@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Anek Devanagari", "Courier New", monospace;
+  background: #111827; /* Dark gray background */
+  color: #ffffff; /* White text */
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  background: #111827; /* Dark gray background */
+  color: #ffffff; /* White text */
+}
+
+/* Star animation for Bootstrap */
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 0 auto;
+  letter-spacing: 0.15em;
+  animation: typing 3.5s steps(40, end);
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #00ff00; }
+}
+
+.glow {
+  color: #ffffff;
+}
+
+.hologram {
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+@keyframes hologram-flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+.console {
+  background: rgba(0, 0, 0, 0.95);
+  border: 2px solid #00ff00;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.4), inset 0 0 20px rgba(0, 255, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.countdown {
+  text-shadow: 0 0 20px #ff0000;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.success {
+  color: #ffffff;
+  animation: success-glow 0.5s ease-in-out;
+}
+
+@keyframes success-glow {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.error {
+  color: #ffffff;
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Neon hover effect for quiz options */
+.quiz-option {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.quiz-option:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 0 20px rgba(13, 202, 240, 0.6),
+    0 0 40px rgba(13, 202, 240, 0.4),
+    0 0 60px rgba(13, 202, 240, 0.2),
+    inset 0 0 20px rgba(13, 202, 240, 0.1);
+  border-color: #0dcaf0 !important;
+  background: linear-gradient(45deg, rgba(13, 202, 240, 0.1), rgba(13, 202, 240, 0.05)) !important;
+}
+
+.quiz-option:hover:not(:disabled)::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #0dcaf0, transparent, #0dcaf0);
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0.7;
+  animation: neon-pulse 2s infinite;
+}
+
+@keyframes neon-pulse {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+/* Enhanced confetti celebration animation */
+.confetti-celebration {
+  animation: celebration-bounce 0.6s ease-in-out;
+}
+
+@keyframes celebration-bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}

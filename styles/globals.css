@@ -1,0 +1,3 @@
+/* Minimal dark globals (kept for compatibility if imported elsewhere) */
+:root { color-scheme: dark; }
+body { background-color: #0f172a; color: #fff; }

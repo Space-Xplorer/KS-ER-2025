@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+/* Minimal global styles to avoid build issues and enforce dark theme */
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: #0f172a; /* slate-900/950 */
+  color: #ffffff;
+}
+
+img, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
