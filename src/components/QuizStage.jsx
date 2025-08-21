@@ -11,33 +11,33 @@ const QuizStage = ({ onComplete, triggerConfetti }) => {
 
   const questions = [
     {
-      question: "Which was India's first satellite, launched in 1975?",
-      options: ["Bhaskara-I", "Aryabhata", "INSAT-1A", "Rohini"],
+      question: "Which Indian satellite was named after an ancient mathematician and astronomer?",
+      options: ["Bhaskara-I", "Aryabhata", "Brahmagupta", "Varahamihira"],
       correct: 1,
     },
     {
-      question: "Which ISRO mission successfully inserted India into Mars orbit in 2014?",
-      options: ["Gaganyaan", "Chandrayaan-1", "Mangalyaan", "INSAT-3C"],
-      correct: 2,
+      question: "What remarkable achievement did India's Mars Orbiter Mission (Mangalyaan) accomplish?",
+      options: ["First to land on Mars", "Cheapest Mars mission ever", "Discovered water on Mars", "First Asian mission to Mars"],
+      correct: 1,
     },
     {
-      question: "Who is known as the 'Father of the Indian Space Program'?",
+      question: "Who founded ISRO and is considered the father of India's space program?",
       options: ["Homi J. Bhabha", "Vikram Sarabhai", "A. P. J. Abdul Kalam", "Satish Dhawan"],
       correct: 1,
     },
     {
-      question: "What was India's first mission to the Moon?",
-      options: ["Chandrayaan-1", "Chandrayaan-2", "Chandrayaan-3", "Astrosat"],
+      question: "Which Chandrayaan mission successfully detected water molecules on the Moon?",
+      options: ["Chandrayaan-1", "Chandrayaan-2", "Chandrayaan-3", "None of them"],
       correct: 0,
     },
     {
-      question: "Which space agency launched the Hubble Space Telescope?",
-      options: ["NASA", "ESA", "ISRO", "Roscosmos"],
-      correct: 0,
+      question: "What is the name of ISRO's heaviest rocket capable of launching 4-ton satellites?",
+      options: ["PSLV", "GSLV Mark II", "GSLV Mark III", "SLV-3"],
+      correct: 2,
     },
     {
-      question: "The Satish Dhawan Space Centre is located at:",
-      options: ["Thiruvananthapuram", "Sriharikota", "Bengaluru", "Chennai"],
+      question: "Which Indian space center is known as the 'Spaceport of India'?",
+      options: ["VSSC Thiruvananthapuram", "SDSC Sriharikota", "ISAC Bengaluru", "SAC Ahmedabad"],
       correct: 1,
     },
   ]
